@@ -1,0 +1,115 @@
+.sidebar-area {
+    width: 280px;
+    height: 100vh;
+    background-color: #ffffff;
+    border-right: 1px solid #e0e0e0;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+}
+
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 20px 0;
+}
+
+.sidebar-header {
+    padding: 0 24px 32px 24px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sidebar-header a {
+    display: block;
+}
+
+.logo-normal {
+    max-width: 120px;
+    height: auto;
+}
+
+.sidebar-menu {
+    flex: 1;
+    padding-top: 16px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 24px;
+    color: #666;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    gap: 12px;
+}
+
+.menu-item:hover {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.menu-item.active {
+    background-color: #e3f2fd;
+    color: #1976d2;
+    border-right: 3px solid #1976d2;
+}
+
+/* Collapsible Menu Styles */
+.menu-item-collapsible {
+    justify-content: space-between;
+}
+
+.active-parent {
+    color: #1976d2;
+    background-color: #f5faff;
+}
+
+.submenu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background-color: #fafafa;
+}
+
+.submenu.expanded {
+    max-height: 500px;
+    /* Arbitrary large height for animation */
+    transition: max-height 0.3s ease-in;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.submenu-item {
+    padding-left: 52px;
+    /* Indent for hierarchy */
+    font-size: 0.95em;
+}
+
+.menu-item .material-icons {
+    font-size: 24px;
+    color: inherit;
+}
+
+.menu-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: inherit;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.gap-3 {
+    gap: 12px;
+}
+
+.flex-grow-1 {
+    flex-grow: 1;
+}

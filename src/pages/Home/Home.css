@@ -1,0 +1,89 @@
+.btn-option {
+    cursor: pointer;
+    width: 100%;
+    min-height: 200px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    background-color: #0d6efd;
+    border: 1px solid #0d6efd;
+    color: white;
+}
+
+.btn-option:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-option_dos {
+    cursor: pointer;
+    width: 100%;
+    min-height: 200px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    color: #0d6efd;
+}
+
+.btn-option_dos:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    border-color: #0d6efd;
+}
+
+.btn-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 1.1rem;
+    width: 100%;
+    gap: 15px;
+}
+
+.Docicono {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo_reportes {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.logo_reportes img {
+    max-width: 200px;
+    height: auto;
+}
+
+.colorUno {
+    color: #1B2128;
+}
+
+.colorsiete {
+    color: #0d6efd;
+}
+
+.backgroundTres {
+    background-color: #f8f9fa;
+}
+
+.backgroundDiez {
+    background-color: #e3f2fd;
+}
+
+.borderTop {
+    border-top: 2px solid #0d6efd;
+}
