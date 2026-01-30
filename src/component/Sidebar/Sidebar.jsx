@@ -20,7 +20,7 @@ const Sidebar = () => {
       icon: 'campaign',
       label: 'Banners',
       children: [
-        { path: '/banners/subir', label: 'Subir banner', icon: 'upload' },
+        { path: '/pages/formato_banner', label: 'Subir banner', icon: 'upload' },
         { path: '/banners/generar', label: 'Generar banner', icon: 'add_photo_alternate' }
       ]
     },
